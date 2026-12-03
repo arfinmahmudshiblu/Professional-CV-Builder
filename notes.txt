@@ -1,0 +1,46 @@
+Prompt Crafting & Concept Design:
+
+    ChatGPT (OpenAI)
+
+    Gemini (Google)
+
+    Claude (Anthropic)
+    deepsheek
+
+Subject + Style + Lighting + Color Palette + Composition (camera angle, ratio, nagative space)
+
+Image & Asset Generation:
+
+    ChatGPT 
+
+    Gemini 
+
+    Midjourney
+
+    Adobe Firefly
+
+    Leonardo.ai
+
+    Ideogram
+
+    Canva
+
+Background Removal & Cleanup:
+
+    Remove.bg
+
+    Photoroom
+
+    Clipdrop (Stability AI)
+
+Vectorization (SVG Conversion):
+
+    Vectorizer.ai (.svg)
+
+    Adobe Illustrator (Image Trace)
+
+Performance & Compression: (webP)
+
+    Squoosh.app (by Google)
+
+    TinyPNG / TinyJPG
